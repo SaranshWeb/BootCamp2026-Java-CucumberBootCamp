@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite errors="0" failures="0" name="io.cucumber.core.plugin.JUnitFormatter" skipped="0" tests="1" time="11.286">
+    <testcase classname="Checking Login &amp; Logout Functionalities of Swag Labs" name="EndToEnd Testing Swag Labs functionalities" time="10.887">
+        <system-out><![CDATA[Given User should open Chrome browser.......................................passed
+When User should enter URL in Browser.......................................passed
+When User should Navigate Home Page.........................................passed
+And Enter Username and Password.............................................passed
+And Click on login PushButton...............................................passed
+Then Message displayed Swag Labs successfully...............................passed
+Then Place hand over on Sauce Labs Backpack item and click..................passed
+Then Click on Add to cart PushButton........................................passed
+Then Click on continue shopping PushButton..................................passed
+And User should Place handover on Sauce Labs Bike Light item................passed
+And Click on Add to cart PushButton.........................................passed
+And Click on checkout.......................................................passed
+Then User Should Quit Swag Labs Application.................................passed
+]]></system-out>
+    </testcase>
+</testsuite>
